@@ -1,9 +1,9 @@
 {
-  "version": "V261227",
+  "version": "V261228",
   "name": "优质聚合源",
   "sources": [
   { "url": "https://cdn.jsdelivr.net/gh/evecus/lx-music@sources/HelloWorld%E9%9F%B3%E6%BA%90%28%E4%B8%AD%E7%A7%8B%E5%BF%AB%E4%B9%90%29.js" },
-  { "url": "https://cdn.jsdelivr.net/gh/evecus/lx-music@sources/fish%20%20music%201.10.05.js" },
+  { "url": "https://cdn.jsdelivr.net/gh/evecus/lx-music@sources/fish_music%201.10.07.js" },
   { "url": "https://cdn.jsdelivr.net/gh/evecus/lx-music@sources/%E4%B8%89%E9%9F%B3%E6%BA%90%E8%9E%8D%E5%90%88V9.9.9.js" },
   { "url": "https://cdn.jsdelivr.net/gh/evecus/lx-music@sources/%E5%85%AD%E6%BA%90%E5%90%88%E4%B8%80%20v1.7.4.js" },
   { "url": "https://cdn.jsdelivr.net/gh/evecus/lx-music@sources/%E5%9B%9E%E9%81%BF%E8%81%9A%E5%90%88V0.0.1.js" },
